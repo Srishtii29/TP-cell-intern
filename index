@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP cell intern</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #ff0000; /* Bright Red */
+            color: white;
+            font-family: 'Arial Black', sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 8vw;
+            margin: 0;
+            text-transform: uppercase;
+            animation: pop 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        p {
+            font-size: 2vw;
+            margin-top: 20px;
+            background: rgba(0,0,0,0.2);
+            padding: 10px 20px;
+            border-radius: 50px;
+        }
+
+        /* Makes the text bounce into view */
+        @keyframes pop {
+            0% { transform: scale(0); }
+            100% { transform: scale(1); }
+        }
+
+        /* Extra annoying background flash */
+        @keyframes flash {
+            0% { background-color: #ff0000; }
+            50% { background-color: #ff8000; }
+            100% { background-color: #ff0000; }
+        }
+
+        body {
+            animation: flash 1s infinite;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🤡 APRIL FOOLS! 🤡</h1>
+    <p>You've been officially pranked.</p>
+    <p> Roorke jaengi madam 🤡</p>
+
+</body>
+</html>
